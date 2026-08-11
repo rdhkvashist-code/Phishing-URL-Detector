@@ -1,0 +1,11 @@
+URL,Risk Score,Result,Warnings
+https://example.com,0,URL APPEARS SAFE,None
+http://192.168.1.10/login,3,SUSPICIOUS URL,URL uses an IP address instead of a domain name; Suspicious keyword found: login; URL does not use HTTPS
+https://example.com/account/verify,2,SUSPICIOUS URL,Suspicious keyword found: verify; Suspicious keyword found: account
+https://example.com,0,URL APPEARS SAFE,None
+http://192.168.1.10/login,3,SUSPICIOUS URL,URL uses an IP address instead of a domain name; Suspicious keyword found: login; URL does not use HTTPS
+https://example.com,0,URL APPEARS SAFE,None
+http://example.com,1,POSSIBLY SUSPICIOUS,URL does not use HTTPS
+http://example.com/login,2,SUSPICIOUS URL,Suspicious keyword found: login; URL does not use HTTPS
+http://example.com/login,2,SUSPICIOUS URL,Suspicious keyword found: login; URL does not use HTTPS
+http://192.168.1.10/login,3,SUSPICIOUS URL,URL uses an IP address instead of a domain name; Suspicious keyword found: login; URL does not use HTTPS
